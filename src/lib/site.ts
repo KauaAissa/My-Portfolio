@@ -5,8 +5,10 @@
  */
 export const SITE = {
   name: "Kauã Aissa",
-  role: "Developer Full Stack | Automation",
+  role: "Full Stack & RPA Developer",
   email: "kaua.aissa.dev@gmail.com",
   github: "https://github.com/KauaAissa",
   linkedin: "https://www.linkedin.com/in/kauaaissa/",
+  url: "https://aissadev.vercel.app",
+  resume: "/kaua-aissa-resume.pdf",
 } as const;

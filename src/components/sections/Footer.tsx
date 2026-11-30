@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowUpRight, AtSign } from "lucide-react";
+import { ArrowUpRight, AtSign, Download } from "lucide-react";
 
 import type { Dictionary } from "@/types/dictionary";
 import { Button } from "@/components/ui/button";
@@ -52,12 +52,20 @@ export function Footer({
           <h2 className="max-w-3xl text-balance text-4xl font-semibold leading-[1.1] tracking-tight sm:text-6xl">
             {dict.title}
           </h2>
-          <Button size="lg" asChild>
-            <a href={`mailto:${dict.email}`}>
-              {dict.cta}
-              <ArrowUpRight className="size-4" />
-            </a>
-          </Button>
+          <div className="flex flex-col gap-3 sm:flex-row">
+            <Button size="lg" asChild>
+              <a href={`mailto:${dict.email}`}>
+                {dict.cta}
+                <ArrowUpRight className="size-4" />
+              </a>
+            </Button>
+            <Button size="lg" variant="outline" asChild>
+              <a href={SITE.resume} download>
+                <Download className="size-4" />
+                {dict.resume}
+              </a>
+            </Button>
+          </div>
         </motion.div>
       </div>
 

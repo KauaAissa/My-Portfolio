@@ -2,7 +2,7 @@
 
 # Kauã Aissa — Portfolio
 
-**Developer Full Stack | Automation**
+**Full Stack & RPA Developer**
 
 Portfólio pessoal premium construído com Next.js, animações cinematográficas e uma cena 3D interativa. Bilíngue (🇧🇷 PT / 🇺🇸 EN), com tema claro/escuro e design inspirado no padrão Awwwards.
 

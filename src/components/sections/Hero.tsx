@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { motion, useTransform } from "framer-motion";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Download } from "lucide-react";
 
 import type { Dictionary } from "@/types/dictionary";
 import { Button } from "@/components/ui/button";
@@ -76,6 +76,12 @@ export function Hero({ dict }: { dict: Dictionary["hero"] }) {
             <a href={SITE.github} target="_blank" rel="noopener noreferrer">
               <GitHubIcon className="size-4" />
               {dict.secondaryCta}
+            </a>
+          </Button>
+          <Button size="lg" variant="outline" asChild>
+            <a href={SITE.resume} download>
+              <Download className="size-4" />
+              {dict.resumeCta}
             </a>
           </Button>
         </motion.div>

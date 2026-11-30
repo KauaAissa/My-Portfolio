@@ -8,84 +8,101 @@
   },
   "hero": {
     "availability": "Disponível para novos projetos",
-    "titleLine1": "Sistemas e automações",
+    "titleLine1": "Sistemas, automações e IA",
     "titleLine2": "que movem negócios.",
-    "subtitle": "Sou Kauã Aissa, Desenvolvedor Full Stack e de Automação. Construo aplicações web escaláveis e automações (Python/RPA) que reduzem custos e eliminam trabalho manual - da concepção ao deploy.",
+    "subtitle": "Sou Kauã Aissa, Desenvolvedor Full Stack & RPA. Construo aplicações web, automações em Python, agentes de IA e integrações que eliminam trabalho manual - da concepção ao deploy.",
     "primaryCta": "Ver projetos",
     "secondaryCta": "GitHub",
+    "resumeCta": "Currículo",
     "scroll": "Role para explorar"
   },
   "about": {
     "eyebrow": "Sobre",
     "title": "Prazer, sou Kauã Aissa.",
-    "role": "Developer Full Stack | Automation",
+    "role": "Full Stack & RPA Developer",
     "paragraphs": [
-      "Desenvolvedor Full Stack e de Automação com 2 anos de experiência em ambientes corporativos de grande porte. Atualmente na rede de Supermercados Pague Menos, atuo no ciclo completo de software - da concepção e levantamento de requisitos ao deploy e à sustentação.",
-      "Trabalho em duas grandes frentes: sistemas web modernos, escaláveis e centrados na experiência do usuário; e eficiência operacional, com scripts (Python/Selenium) e automações (RPA) que geram redução drástica de custos e ganho de performance.",
-      "Perfil analítico e sistêmico, focado na mitigação ágil de incidentes sob pressão e na melhoria contínua de sistemas legados. Também presto suporte a chamados de Service Desk. Formado pelo programa P-TECH/AMS (parceria IBM e Centro Paula Souza) e, atualmente, aprofundando meus estudos em agentes inteligentes e IA."
+      "Desenvolvedor Full Stack & RPA no Supermercados Pague Menos. Atuo no ciclo completo de software: levantamento de requisitos com as áreas de negócio, modelagem de banco, desenvolvimento, deploy e sustentação.",
+      "Construo sistemas web em React, Next.js, Node.js e TypeScript usados diariamente por diferentes áreas, robôs RPA em Python que reduziram dentre 60% a 100% o tempo de processos e integrações entre Oracle, SAP, Senior, SharePoint, Microsoft Graph e SEFAZ.",
+      "Também desenvolvo agentes de IA: um para o time de suporte, que acelera a investigação de incidentes com análise de logs, payloads e consultas SQL; um para o RH, que responde dúvidas dos colaboradores; e um para o time de desenvolvimento, que orienta padrões de código e nomenclatura. Atuei ainda com visão computacional em automações de reconhecimento facial.",
+      "Formado em Análise e Desenvolvimento de Sistemas pela FATEC Americana e egresso do programa P-TECH/AMS (parceria IBM e Centro Paula Souza)."
     ],
     "skillsTitle": "Competências",
     "skills": [
       {
         "group": "Frontend",
-        "items": ["React", "TypeScript", "JavaScript", "HTML5", "CSS3", "Figma"]
+        "items": ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Figma"]
       },
       {
-        "group": "Backend & Legados",
-        "items": ["Node.js", "NestJS", "Next.js", "Python", "PHP", "Laravel"]
+        "group": "Backend",
+        "items": ["Node.js", "NestJS", "Express", "Python", "Flask", "PHP", "Laravel"]
+      },
+      {
+        "group": "IA & Automação",
+        "items": ["Agentes de IA", "OpenAI", "Claude", "RPA", "Selenium", "OpenCV", "n8n"]
+      },
+      {
+        "group": "Integrações",
+        "items": ["APIs REST", "SOAP", "SAP", "Microsoft Graph", "SFTP", "XML", "JSON"]
       },
       {
         "group": "Bancos de Dados",
-        "items": ["Oracle", "PostgreSQL", "MySQL", "MariaDB", "MongoDB"]
+        "items": ["Oracle", "SQL", "PL/SQL", "PostgreSQL", "MySQL", "MongoDB"]
       },
       {
         "group": "Ferramentas",
-        "items": ["Git/GitHub", "Jira", "Service Desk", "Documentação"]
+        "items": ["Git/GitHub", "Jira", "Scrum", "Service Desk", "Documentação"]
       }
     ],
     "languagesTitle": "Idiomas",
-    "languages": ["Português - Nativo", "Inglês - Avançado/Fluente"]
+    "languages": ["Português - Nativo", "Inglês - Fluente", "Espanhol - Básico"]
   },
   "metrics": {
     "eyebrow": "Impacto",
     "title": "Resultados que falam por si.",
-    "subtitle": "Foco em qualidade, segurança e resultado em cada entrega.",
+    "subtitle": "Números do dia a dia em ambiente corporativo de grande porte.",
     "items": [
       {
         "value": "20+",
         "label": "Sistemas & automações",
-        "description": "Entregues com foco em qualidade e resultado."
+        "description": "Entregues em produção para diferentes áreas da empresa."
       },
       {
-        "value": "2",
-        "label": "Anos de experiência",
-        "description": "Em ambientes corporativos de grande porte."
+        "value": "+60%",
+        "label": "Menos tempo de processo",
+        "description": "Redução mensurada nos fluxos automatizados com RPA. Onde variam entre 60% e 100% do tempo de processo."
       },
       {
-        "value": "100%",
-        "label": "Ciclo completo",
-        "description": "Da concepção e requisitos ao deploy e sustentação."
+        "value": "3",
+        "label": "Agentes de IA",
+        "description": "Em uso pelos times de suporte, RH e desenvolvimento."
       },
       {
-        "value": "24/7",
-        "label": "Sustentação & suporte",
-        "description": "Mitigação ágil de incidentes e melhoria contínua."
+        "value": "10-20",
+        "label": "Chamados por semana",
+        "description": "Investigados até a causa raiz, em código, integrações e dados."
       }
     ]
   },
   "projects": {
     "eyebrow": "Portfólio selecionado",
     "title": "Projetos em destaque.",
-    "subtitle": "Uma seleção de sistemas e automações com foco em impacto real.",
+    "subtitle": "Uma seleção de sistemas, automações e IA com foco em impacto real.",
     "viewProject": "Ver projeto",
     "viewProfile": "Veja mais sobre mim",
     "items": [
       {
-        "name": "NeoCognix Lab",
-        "category": "Front-end · UI Imersiva",
-        "description": "Portal interativo que simula o painel de um laboratório de pesquisa avançada. Interface inspirada em HUDs de ficção científica, com glassmorphism, neon glow, partículas e transições fluidas, apresentando quatro tecnologias fictícias com módulos de simulação.",
-        "tags": ["React", "UI/UX", "Glassmorphism", "Animations"],
-        "url": "https://github.com/KauaAissa/neocognix-lab"
+        "name": "+20 Sistemas & Automações",
+        "category": "Experiência Profissional",
+        "description": "Em ambiente corporativo, entreguei mais de 20 sistemas e automações: agentes de IA para suporte, RH e desenvolvimento, robôs RPA, integrações com Oracle, SAP e Senior, visão computacional e sistemas web com dashboards. Por confidencialidade, os detalhes não podem ser divulgados publicamente.",
+        "tags": ["Agentes de IA", "RPA", "Integrações", "Full Stack"],
+        "url": "https://www.linkedin.com/in/kauaaissa/"
+      },
+      {
+        "name": "WhatsApp AI Chatbot",
+        "category": "IA · Chatbot",
+        "description": "Chatbot inteligente para WhatsApp em Python + Flask, integrado à API da OpenAI e à WhatsApp Cloud API (Meta), respondendo mensagens de forma automática e contextual.",
+        "tags": ["Python", "Flask", "OpenAI", "WhatsApp API"],
+        "url": "https://github.com/KauaAissa/whatsapp-ai-chatbot"
       },
       {
         "name": "SEFAZ NF-e",
@@ -102,31 +119,25 @@
         "url": "https://github.com/KauaAissa/culinary-ai-chat"
       },
       {
-        "name": "WhatsApp AI Chatbot",
-        "category": "IA · Chatbot",
-        "description": "Chatbot inteligente para WhatsApp em Python + Flask, integrado à API da OpenAI e à WhatsApp Cloud API (Meta), respondendo mensagens de forma automática e contextual.",
-        "tags": ["Python", "Flask", "OpenAI", "WhatsApp API"],
-        "url": "https://github.com/KauaAissa/whatsapp-ai-chatbot"
+        "name": "NeoCognix Lab",
+        "category": "Front-end · UI Imersiva",
+        "description": "Portal interativo que simula o painel de um laboratório de pesquisa avançada. Interface inspirada em HUDs de ficção científica, com glassmorphism, neon glow, partículas e transições fluidas, apresentando quatro tecnologias fictícias com módulos de simulação.",
+        "tags": ["React", "UI/UX", "Glassmorphism", "Animations"],
+        "url": "https://github.com/KauaAissa/neocognix-lab"
       },
       {
         "name": "Windows Non-Admin Launcher",
-        "category": "Segurança · Scripting",
-        "description": "Script .bat focado em segurança que usa a variável RunAsInvoker do Windows para executar programas em modo de compatibilidade, ignorando manifestos que exigem privilégios de administrador sem herdar as permissões do processo pai.",
-        "tags": ["Batch", "Windows", "Segurança"],
+        "category": "Windows · Scripting",
+        "description": "Script .bat que executa programas como usuário comum, sem elevação de privilégio, usando o modo de compatibilidade RunAsInvoker do Windows. Útil para testar aplicações em estações com políticas de restrição de administrador.",
+        "tags": ["Batch", "Windows", "Políticas de acesso"],
         "url": "https://github.com/KauaAissa/windows-non-admin-launcher"
-      },
-      {
-        "name": "+20 Sistemas & Automações",
-        "category": "Experiência Profissional",
-        "description": "Atuando em ambiente corporativo, entreguei mais de 20 sistemas e automações com foco em qualidade e resultados. Por confidencialidade, os projetos específicos não podem ser divulgados publicamente.",
-        "tags": ["Full Stack", "RPA", "Sustentação", "Service Desk"],
-        "url": "https://www.linkedin.com/in/kauaaissa/"
       }
     ]
   },
   "footer": {
-    "title": "Vamos construir algo excepcional.",
-    "cta": "Iniciar um projeto",
+    "title": "Gostou do que viu? Vamos conversar.",
+    "cta": "Entrar em contato",
+    "resume": "Baixar currículo",
     "email": "kaua.aissa.dev@gmail.com",
     "nav": "Navegação",
     "social": "Redes"

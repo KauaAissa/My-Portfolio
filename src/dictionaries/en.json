@@ -8,84 +8,101 @@
   },
   "hero": {
     "availability": "Available for new projects",
-    "titleLine1": "Systems and automations",
+    "titleLine1": "Systems, automation and AI",
     "titleLine2": "that move business.",
-    "subtitle": "I'm Kauã Aissa, a Full Stack & Automation Developer. I build scalable web applications and automations (Python/RPA) that cut costs and eliminate manual work - from concept to deploy.",
+    "subtitle": "I'm Kauã Aissa, a Full Stack & RPA Developer. I build web applications, Python automations, AI agents and integrations that eliminate manual work - from concept to deploy.",
     "primaryCta": "View projects",
     "secondaryCta": "GitHub",
+    "resumeCta": "Resume",
     "scroll": "Scroll to explore"
   },
   "about": {
     "eyebrow": "About",
     "title": "Hi, I'm Kauã Aissa.",
-    "role": "Developer Full Stack | Automation",
+    "role": "Full Stack & RPA Developer",
     "paragraphs": [
-      "Full Stack & Automation Developer with 2 years of experience in large corporate environments. Currently at the Pague Menos supermarket chain, I work across the full software lifecycle - from concept and requirements gathering to deployment and support.",
-      "I operate on two main fronts: modern, scalable web systems focused on user experience; and operational efficiency, with scripts (Python/Selenium) and process automations (RPA) that deliver drastic cost reduction and performance gains.",
-      "Analytical and systemic profile, focused on the agile mitigation of incidents under pressure and the continuous improvement of legacy systems. I also provide Service Desk support. Graduate of the P-TECH/AMS program (IBM and Centro Paula Souza partnership) and currently deepening my studies in intelligent agents and AI."
+      "Full Stack & RPA Developer at Supermercados Pague Menos, a large Brazilian supermarket chain. I work across the whole software lifecycle: requirements with business teams, database modeling, development, deploy and support.",
+      "I build web systems with React, Next.js, Node.js and TypeScript used daily by different departments, Python RPA bots that cut process time by around 60%, and integrations between Oracle, SAP, Senior, SharePoint, Microsoft Graph and SEFAZ.",
+      "I also build AI agents: one for the support team, speeding up incident investigation with log, payload and SQL analysis; one for HR, answering employee questions; and one for the development team, guiding coding and naming standards. I have also worked with computer vision for shelf recognition and facial recognition.",
+      "Systems Analysis and Development graduate from FATEC Americana and alumnus of the P-TECH/AMS program (IBM and Centro Paula Souza partnership)."
     ],
     "skillsTitle": "Skills",
     "skills": [
       {
         "group": "Frontend",
-        "items": ["React", "TypeScript", "JavaScript", "HTML5", "CSS3", "Figma"]
+        "items": ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Figma"]
       },
       {
-        "group": "Backend & Legacy",
-        "items": ["Node.js", "NestJS", "Next.js", "Python", "PHP", "Laravel"]
+        "group": "Backend",
+        "items": ["Node.js", "NestJS", "Express", "Python", "Flask", "PHP", "Laravel"]
+      },
+      {
+        "group": "AI & Automation",
+        "items": ["AI Agents", "OpenAI", "Claude", "RPA", "Selenium", "OpenCV", "n8n"]
+      },
+      {
+        "group": "Integration",
+        "items": ["REST APIs", "SOAP", "SAP", "Microsoft Graph", "SFTP", "XML", "JSON"]
       },
       {
         "group": "Databases",
-        "items": ["Oracle", "PostgreSQL", "MySQL", "MariaDB", "MongoDB"]
+        "items": ["Oracle", "SQL", "PL/SQL", "PostgreSQL", "MySQL", "MongoDB"]
       },
       {
         "group": "Tools",
-        "items": ["Git/GitHub", "Jira", "Service Desk", "Documentation"]
+        "items": ["Git/GitHub", "Jira", "Scrum", "Service Desk", "Documentation"]
       }
     ],
     "languagesTitle": "Languages",
-    "languages": ["Portuguese - Native", "English - Advanced/Fluent"]
+    "languages": ["Portuguese - Native", "English - Fluent"]
   },
   "metrics": {
     "eyebrow": "Impact",
     "title": "Results that speak for themselves.",
-    "subtitle": "Focused on quality, security and results in every delivery.",
+    "subtitle": "Day-to-day numbers from a large corporate environment.",
     "items": [
       {
         "value": "20+",
         "label": "Systems & automations",
-        "description": "Delivered with a focus on quality and results."
+        "description": "Delivered to production for different departments."
       },
       {
-        "value": "2",
-        "label": "Years of experience",
-        "description": "In large corporate environments."
+        "value": "60%",
+        "label": "Less process time",
+        "description": "Estimated reduction in RPA-automated workflows."
       },
       {
-        "value": "100%",
-        "label": "Full lifecycle",
-        "description": "From concept and requirements to deploy and support."
+        "value": "3",
+        "label": "AI agents",
+        "description": "Used by the support, HR and development teams."
       },
       {
-        "value": "24/7",
-        "label": "Support & sustaining",
-        "description": "Agile incident mitigation and continuous improvement."
+        "value": "10-20",
+        "label": "Tickets per week",
+        "description": "Traced to the root cause in code, integrations and data."
       }
     ]
   },
   "projects": {
     "eyebrow": "Selected work",
     "title": "Featured projects.",
-    "subtitle": "A selection of systems and automations focused on real impact.",
+    "subtitle": "A selection of systems, automation and AI focused on real impact.",
     "viewProject": "View project",
     "viewProfile": "See more about me",
     "items": [
       {
-        "name": "NeoCognix Lab",
-        "category": "Front-end · Immersive UI",
-        "description": "Interactive portal simulating the control panel of an advanced research laboratory. Interface inspired by sci-fi HUDs, combining glassmorphism, neon glow, animated particles and fluid transitions, presenting four fictional technologies with simulation modules.",
-        "tags": ["React", "UI/UX", "Glassmorphism", "Animations"],
-        "url": "https://github.com/KauaAissa/neocognix-lab"
+        "name": "+20 Systems & Automations",
+        "category": "Professional Experience",
+        "description": "In a corporate environment, I have delivered more than 20 systems and automations: AI agents for support, HR and development, RPA bots, integrations with Oracle, SAP and Senior, computer vision and web systems with dashboards. Due to confidentiality, details cannot be disclosed publicly.",
+        "tags": ["AI Agents", "RPA", "Integration", "Full Stack"],
+        "url": "https://www.linkedin.com/in/kauaaissa/"
+      },
+      {
+        "name": "WhatsApp AI Chatbot",
+        "category": "AI · Chatbot",
+        "description": "Intelligent WhatsApp chatbot built with Python + Flask, integrated with the OpenAI API and the WhatsApp Cloud API (Meta), replying to messages automatically and contextually.",
+        "tags": ["Python", "Flask", "OpenAI", "WhatsApp API"],
+        "url": "https://github.com/KauaAissa/whatsapp-ai-chatbot"
       },
       {
         "name": "SEFAZ NF-e",
@@ -102,31 +119,25 @@
         "url": "https://github.com/KauaAissa/culinary-ai-chat"
       },
       {
-        "name": "WhatsApp AI Chatbot",
-        "category": "AI · Chatbot",
-        "description": "Intelligent WhatsApp chatbot built with Python + Flask, integrated with the OpenAI API and the WhatsApp Cloud API (Meta), replying to messages automatically and contextually.",
-        "tags": ["Python", "Flask", "OpenAI", "WhatsApp API"],
-        "url": "https://github.com/KauaAissa/whatsapp-ai-chatbot"
+        "name": "NeoCognix Lab",
+        "category": "Front-end · Immersive UI",
+        "description": "Interactive portal simulating the control panel of an advanced research laboratory. Interface inspired by sci-fi HUDs, combining glassmorphism, neon glow, animated particles and fluid transitions, presenting four fictional technologies with simulation modules.",
+        "tags": ["React", "UI/UX", "Glassmorphism", "Animations"],
+        "url": "https://github.com/KauaAissa/neocognix-lab"
       },
       {
         "name": "Windows Non-Admin Launcher",
-        "category": "Security · Scripting",
-        "description": "Security-focused .bat script that uses the Windows RunAsInvoker variable to run programs in compatibility mode, ignoring manifests that require administrator privileges without inheriting the parent process permissions.",
-        "tags": ["Batch", "Windows", "Security"],
+        "category": "Windows · Scripting",
+        "description": "Batch script that runs programs as a standard user, without privilege elevation, using the Windows RunAsInvoker compatibility mode. Useful for testing applications on workstations with administrator restriction policies.",
+        "tags": ["Batch", "Windows", "Access policies"],
         "url": "https://github.com/KauaAissa/windows-non-admin-launcher"
-      },
-      {
-        "name": "+20 Systems & Automations",
-        "category": "Professional Experience",
-        "description": "Working in a corporate environment, I have delivered more than 20 systems and automations focused on quality and results. Due to confidentiality, the specific projects cannot be disclosed publicly.",
-        "tags": ["Full Stack", "RPA", "Sustaining", "Service Desk"],
-        "url": "https://www.linkedin.com/in/kauaaissa/"
       }
     ]
   },
   "footer": {
-    "title": "Let's build something exceptional.",
-    "cta": "Start a project",
+    "title": "Liked what you saw? Let's talk.",
+    "cta": "Get in touch",
+    "resume": "Download resume",
     "email": "kaua.aissa.dev@gmail.com",
     "nav": "Navigation",
     "social": "Social"

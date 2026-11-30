@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/shared/theme-provider";
+import { SITE } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,10 +14,28 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const title = "Kauã Aissa | Full Stack & RPA Developer";
+const description =
+  "Desenvolvedor Full Stack & RPA. Aplicações web, automações em Python, agentes de IA e integrações de sistemas que eliminam trabalho manual.";
+
 export const metadata: Metadata = {
-  title: "Developer Full Stack | Automation",
-  description:
-    "Kauã Aissa - Desenvolvedor Full Stack e de Automação. Aplicações web escaláveis e automações (Python/RPA) que reduzem custos e eliminam trabalho manual.",
+  metadataBase: new URL(SITE.url),
+  title,
+  description,
+  openGraph: {
+    type: "website",
+    url: SITE.url,
+    siteName: SITE.name,
+    title,
+    description,
+    locale: "pt_BR",
+    alternateLocale: ["en_US"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
 };
 
 export default function RootLayout({
