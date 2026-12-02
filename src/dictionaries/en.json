@@ -14,6 +14,7 @@
     "primaryCta": "View projects",
     "secondaryCta": "GitHub",
     "resumeCta": "Resume",
+    "resumeUrl": "/kaua-aissa-resume-en.pdf",
     "scroll": "Scroll to explore"
   },
   "about": {
@@ -138,6 +139,7 @@
     "title": "Liked what you saw? Let's talk.",
     "cta": "Get in touch",
     "resume": "Download resume",
+    "resumeUrl": "/kaua-aissa-resume-en.pdf",
     "email": "kaua.aissa.dev@gmail.com",
     "nav": "Navigation",
     "social": "Social"

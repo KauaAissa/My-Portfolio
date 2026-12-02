@@ -9,6 +9,4 @@ export const SITE = {
   email: "kaua.aissa.dev@gmail.com",
   github: "https://github.com/KauaAissa",
   linkedin: "https://www.linkedin.com/in/kauaaissa/",
-  url: "https://aissadev.vercel.app",
-  resume: "/kaua-aissa-resume.pdf",
-} as const;
+  url: "https://aissadev.vercel.app",} as const;

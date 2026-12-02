@@ -60,7 +60,7 @@ export function Footer({
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <a href={SITE.resume} download>
+              <a href={dict.resumeUrl} download>
                 <Download className="size-4" />
                 {dict.resume}
               </a>
